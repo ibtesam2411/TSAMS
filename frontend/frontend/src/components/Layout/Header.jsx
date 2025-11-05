@@ -9,7 +9,7 @@ export const Header = ({ user, onLogout }) => {
           <div className="brand-icon">
             <Package size={28} />
           </div>
-          <h1 className="brand-title">EquipQR</h1>
+          <h1 className="brand-title">TSAMS</h1>
         </div>
 
         

@@ -28,7 +28,7 @@ export const Register = ({ onRegister, onSwitchToLogin }) => {
           <div className="login-icon">
             <Package size={40} />
           </div>
-          <h1 className="login-title">EquipQR</h1>
+          <h1 className="login-title">TSAMS</h1>
           <p className="login-subtitle">@thapar.edu users only</p>
         </div>
 
